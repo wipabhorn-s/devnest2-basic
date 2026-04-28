@@ -1,0 +1,10 @@
+app.ts
+README.md
+# *.txt
+dir1/
+
+dir3/*
+!dir3/.gitkeep
+
+.env*
+!.env.example
